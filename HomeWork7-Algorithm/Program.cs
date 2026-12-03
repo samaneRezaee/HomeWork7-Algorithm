@@ -1,6 +1,7 @@
 ﻿using HomeWork7_Algorithm.task_3_sum_digit_;
 using HomeWork7_Algorithm.Task1_number_of_digit_;
 using HomeWork7_Algorithm.task2_is_prime_;
+using HomeWork7_Algorithm.Task4_palindrome_;
 using SharedCore;
 namespace HomeWork7_Algorithm
 {
@@ -40,9 +41,17 @@ namespace HomeWork7_Algorithm
 
             //task 3: sum digits
             SumDigit sumDigit = new SumDigit();
-            var inputNumToSumDigit= GetInputs.getInputNum();
+            var inputNumToSumDigit = GetInputs.getInputNum();
             var resultNum = sumDigit.SumDigitNum(inputNumToSumDigit);
             Console.WriteLine($"Sum of digits is: {resultNum}");
+
+            //task 4 : Palindrome
+            Palindrome palindrome = new Palindrome();
+            int inputPalindrome= GetInputs.getInputNumInt();
+            bool testPalindrome = palindrome.IsPalindrome(inputPalindrome);
+            palindrome.PalindromeresultPrint(testPalindrome);
+
+            
 
         }//end of main method
     }
