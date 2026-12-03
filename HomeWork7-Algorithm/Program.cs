@@ -2,6 +2,7 @@
 using HomeWork7_Algorithm.Task1_number_of_digit_;
 using HomeWork7_Algorithm.task2_is_prime_;
 using HomeWork7_Algorithm.Task4_palindrome_;
+using HomeWork7_Algorithm.task5_GCD_;
 using SharedCore;
 namespace HomeWork7_Algorithm
 {
@@ -47,11 +48,18 @@ namespace HomeWork7_Algorithm
 
             //task 4 : Palindrome
             Palindrome palindrome = new Palindrome();
-            int inputPalindrome= GetInputs.getInputNumInt();
+            int inputPalindrome = GetInputs.getInputNumInt();
             bool testPalindrome = palindrome.IsPalindrome(inputPalindrome);
             palindrome.PalindromeresultPrint(testPalindrome);
 
-            
+            //task 5: GCD
+            Gcd gcd = new Gcd();
+
+            long firstNum = GetInputs.getInputNum();
+
+            long secondNum = GetInputs.getInputNum();
+
+            Console.WriteLine($"The GCD between {firstNum} and {secondNum} is: {gcd.CalculateGcd(firstNum, secondNum)}");
 
         }//end of main method
     }
