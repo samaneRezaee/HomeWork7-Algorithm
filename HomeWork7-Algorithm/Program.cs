@@ -4,6 +4,7 @@ using HomeWork7_Algorithm.task2_is_prime_;
 using HomeWork7_Algorithm.Task4_palindrome_;
 using HomeWork7_Algorithm.task5_GCD_;
 using HomeWork7_Algorithm.task6_reverse_;
+using HomeWork7_Algorithm.task7_binary_;
 using SharedCore;
 namespace HomeWork7_Algorithm
 {
@@ -66,6 +67,11 @@ namespace HomeWork7_Algorithm
             Reverse reverse = new Reverse();
             int inputToReverse = GetInputs.getInputNumInt();
             Console.WriteLine($"The reverse of input number is: {reverse.ReverseNumber(inputToReverse)}");
+
+            //task 7: binary
+            ToBinary toBinary = new ToBinary();
+            int decimalInput = GetInputs.getInputNumInt();
+            Console.WriteLine($"The binary of {decimalInput} is: {toBinary.ChangeToBinary(decimalInput)}");
 
         }//end of main method
     }
