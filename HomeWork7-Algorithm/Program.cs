@@ -5,6 +5,7 @@ using HomeWork7_Algorithm.Task4_palindrome_;
 using HomeWork7_Algorithm.task5_GCD_;
 using HomeWork7_Algorithm.task6_reverse_;
 using HomeWork7_Algorithm.task7_binary_;
+using HomeWork7_Algorithm.task8_permute_;
 using SharedCore;
 namespace HomeWork7_Algorithm
 {
@@ -72,6 +73,12 @@ namespace HomeWork7_Algorithm
             ToBinary toBinary = new ToBinary();
             int decimalInput = GetInputs.getInputNumInt();
             Console.WriteLine($"The binary of {decimalInput} is: {toBinary.ChangeToBinary(decimalInput)}");
+
+            //task 8: permute
+            Permute permute = new Permute();
+            Console.Write("enter an string to permute: ");
+            string s = Console.ReadLine();
+            permute.CreatePermute(s.ToCharArray(), 0);
 
         }//end of main method
     }
