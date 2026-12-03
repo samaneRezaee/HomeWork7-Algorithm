@@ -3,6 +3,7 @@ using HomeWork7_Algorithm.Task1_number_of_digit_;
 using HomeWork7_Algorithm.task2_is_prime_;
 using HomeWork7_Algorithm.Task4_palindrome_;
 using HomeWork7_Algorithm.task5_GCD_;
+using HomeWork7_Algorithm.task6_reverse_;
 using SharedCore;
 namespace HomeWork7_Algorithm
 {
@@ -60,6 +61,11 @@ namespace HomeWork7_Algorithm
             long secondNum = GetInputs.getInputNum();
 
             Console.WriteLine($"The GCD between {firstNum} and {secondNum} is: {gcd.CalculateGcd(firstNum, secondNum)}");
+
+            //task 6: Reverse number
+            Reverse reverse = new Reverse();
+            int inputToReverse = GetInputs.getInputNumInt();
+            Console.WriteLine($"The reverse of input number is: {reverse.ReverseNumber(inputToReverse)}");
 
         }//end of main method
     }
