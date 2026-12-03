@@ -6,6 +6,7 @@ using HomeWork7_Algorithm.task5_GCD_;
 using HomeWork7_Algorithm.task6_reverse_;
 using HomeWork7_Algorithm.task7_binary_;
 using HomeWork7_Algorithm.task8_permute_;
+using HomeWork7_Algorithm.task9_duplicate_;
 using SharedCore;
 namespace HomeWork7_Algorithm
 {
@@ -79,6 +80,13 @@ namespace HomeWork7_Algorithm
             Console.Write("enter an string to permute: ");
             string s = Console.ReadLine();
             permute.CreatePermute(s.ToCharArray(), 0);
+
+            //task 9: duplicate
+            Duplicate duplicate = new Duplicate();
+            int[] inputNumToFindDuplicate = GetInputs.GetInputArray();
+            bool hasDup = duplicate.HasDuplicate(inputNumToFindDuplicate);
+            if (hasDup) { Console.WriteLine("This array has duplicate."); }
+            else { Console.WriteLine(" There is no duplicate."); }
 
         }//end of main method
     }
